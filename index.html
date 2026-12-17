@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51 自习室 · 单片机原理及应用</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap top"><a class="brand" href="#home"><svg viewBox="0 0 40 40" width="36" fill="none" stroke="currentColor" stroke-width="3"><rect x="7" y="7" width="26" height="26" rx="5"/><path d="M14 2v5m12-5v5M14 33v5m12-5v5M2 14h5m-5 12h5m26-12h5m-5 12h5M12 22h5v-6h6v6h5"/></svg>51 自习室</a>
+<nav><a href="#home">章节学习</a><a href="#test">题库检测</a><a href="#review">错题复习</a></nav>
+<button onclick="searchBox()" class="quiet" aria-label="搜索课件和题目"><svg viewBox="0 0 24 24" width="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜索</span></button></div></header>
+<main class="wrap"></main><footer class="wrap">2026–27–1　单片机原理及应用　 ·　 <span id="storage">进度保存在当前浏览器</span><br><a class="link" href="https://github.com/alexis-zhang0503/mcs51-study/tree/main/originals" target="_blank" rel="noopener">课件与 Word 原件（需私有仓库权限）↗</a></footer>
+<dialog><div class="row"><strong>搜索课程</strong><button onclick="this.closest('dialog').close()">关闭</button></div>
+<input type="search" placeholder="搜索考点、课件文字或题目，如 TMOD" aria-label="关键词" oninput="searchFor(this.value)"><div id="hits"></div></dialog>
+<script src="data.js"></script><script src="app.js"></script></html>
+
